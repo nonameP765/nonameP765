@@ -1,6 +1,6 @@
 <!-- setsuna.kr 웹 레포의 content/*.ts에서 만든 파일입니다. 직접 고치지 말고 web 레포에서 `npm run profile`을 돌리세요. -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/header-dark.png?v=a8deca6c"><img src="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/header-light.png?v=835745a0" alt="김도현 (YUKI). 불편한 일이 보이면, 자동으로 돌아가게 만듭니다." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/header-dark.png?v=39425254"><img src="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/header-light.png?v=be6fe808" alt="김도현 (YUKI). 불편한 일이 보이면, 자동으로 돌아가게 만듭니다." width="100%"></picture>
 
 선린인터넷고와 SW마에스트로 10기를 거쳐 고3에 첫 회사에 들어갔습니다. 웹프론트 챕터 리드와 스타트업 CTO를 지나 지금은 Recipeon에서 제조, 유통 SaaS Monask의 프론트와 AI 에이전트를 만듭니다.
 
