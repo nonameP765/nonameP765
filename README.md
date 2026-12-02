@@ -26,7 +26,7 @@
 
 </details>
 
-<a href="https://git.io/streak-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=nonamep765&date_format=%5BY.%5Dn.j&exclude_days=Sun%2CSat&hide_border=false&card_width=830&background=16171A&border=2A2C31&stroke=2A2C31&ring=ECEDEF&fire=3DD68C&currStreakNum=ECEDEF&sideNums=ECEDEF&currStreakLabel=ECEDEF&sideLabels=A3A7AE&dates=6E727A"><img src="https://streak-stats.demolab.com?user=nonamep765&date_format=%5BY.%5Dn.j&exclude_days=Sun%2CSat&hide_border=false&card_width=830&background=FFFFFF&border=D8DAD5&stroke=D8DAD5&ring=15161A&fire=17864A&currStreakNum=15161A&sideNums=15161A&currStreakLabel=15161A&sideLabels=5C5F65&dates=8C9096" alt="GitHub 커밋 연속 기록" width="100%"></picture></a>
+<a href="https://git.io/streak-stats"><picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=nonamep765&date_format=%5BY.%5Dn.j&exclude_days=Sun%2CSat&hide_border=false&card_width=830&disable_animations=true&background=16171A&border=2A2C31&stroke=2A2C31&ring=ECEDEF&fire=3DD68C&currStreakNum=ECEDEF&sideNums=ECEDEF&currStreakLabel=ECEDEF&sideLabels=A3A7AE&dates=6E727A"><img src="https://streak-stats.demolab.com?user=nonamep765&date_format=%5BY.%5Dn.j&exclude_days=Sun%2CSat&hide_border=false&card_width=830&disable_animations=true&background=FFFFFF&border=D8DAD5&stroke=D8DAD5&ring=15161A&fire=17864A&currStreakNum=15161A&sideNums=15161A&currStreakLabel=15161A&sideLabels=5C5F65&dates=8C9096" alt="GitHub 커밋 연속 기록" width="100%"></picture></a>
 
 <sub>FIG. 2: GitHub 커밋 기록</sub>
 
