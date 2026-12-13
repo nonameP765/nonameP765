@@ -1,6 +1,6 @@
 <!-- setsuna.kr 웹 레포의 content/*.ts에서 만든 파일입니다. 직접 고치지 말고 web 레포에서 `npm run profile`을 돌리세요. -->
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/header-dark.png?v=39425254"><img src="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/header-light.png?v=be6fe808" alt="김도현 (YUKI). 불편한 일이 보이면, 자동으로 돌아가게 만듭니다." width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/header-dark.png?v=45a1b0e1"><img src="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/header-light.png?v=4f2d46fe" alt="김도현 (YUKI). 불편한 일이 보이면, 자동으로 돌아가게 만듭니다." width="100%"></picture>
 
 선린인터넷고와 SW마에스트로 10기를 거쳐 고3에 첫 회사에 들어갔습니다. 웹프론트 챕터 리드와 스타트업 CTO를 지나 지금은 Recipeon에서 제조, 유통 SaaS Monask의 프론트와 AI 에이전트를 만듭니다.
 
@@ -8,7 +8,7 @@
 
 ## 일한 곳
 
-<a href="https://setsuna.kr/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/timeline-dark.png?v=f8a5219f"><img src="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/timeline-light.png?v=532cac95" alt="2019년부터 일한 회사 6곳과 YukiTec의 기간을 나타낸 타임라인" width="100%"></picture></a>
+<a href="https://setsuna.kr/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/timeline-dark.png?v=494795d6"><img src="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/timeline-light.png?v=4dbaebc6" alt="2019년부터 일한 회사 6곳과 YukiTec의 기간을 나타낸 타임라인" width="100%"></picture></a>
 
 <sub>회사 6곳, 프로젝트 37개. 프로젝트별 내용은 [setsuna.kr/portfolio](https://setsuna.kr/portfolio)에 있습니다.</sub>
 
@@ -30,7 +30,7 @@
 
 ## 회사 밖에서
 
-YukiTec은 개발자 김도현이 기획부터 개발, 운영까지 맡아 만드는 1인 제품 스튜디오입니다. 지금 빗겨가다를 비롯한 서비스 다섯 개를 운영하고 있습니다. 서비스 목록과 상태는 [YukiTec](https://github.com/YukiTec)에 있습니다.
+YukiTec은 개발자 김도현이 기획부터 개발, 운영까지 맡아 만드는 1인 제품 스튜디오입니다. 지금 AIRP, 빗겨가다 등 서비스 여섯 개를 운영하고 있습니다. 서비스 목록과 상태는 [YukiTec](https://github.com/YukiTec)에 있습니다.
 
 ## 주로 쓰는 것
 
