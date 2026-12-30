@@ -2,7 +2,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/header-dark.png?v=614c76a9"><img src="https://raw.githubusercontent.com/nonameP765/nonameP765/main/assets/header-light.png?v=d7c4a0f8" alt="김도현 (YUKI). 불편한 일이 보이면, 자동으로 돌아가게 만듭니다." width="100%"></picture>
 
-선린인터넷고 3학년 때 SW마에스트로 10기에 참여했고 같은 해 첫 회사에 들어갔습니다. 웹프론트 챕터 리드와 스타트업 CTO로 일했고 지금은 Recipeon에서 제조, 유통 SaaS Monask를 풀스택으로 개발하고 AI 에이전트도 만들고 있습니다.
+선린인터넷고 3학년 때 SW마에스트로 10기에 참여했고 같은 해 첫 회사에 들어갔습니다. 웹프론트 챕터 리드와 스타트업 CTO를 거쳐 지금은 Recipeon에서 제조, 유통 SaaS인 Monask를 풀스택으로 개발합니다. AI 에이전트도 만들고 있습니다.
 
 [setsuna.kr](https://setsuna.kr) / [포트폴리오](https://setsuna.kr/portfolio) / [유키 소개](https://setsuna.kr/about)
 
